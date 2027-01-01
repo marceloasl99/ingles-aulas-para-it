@@ -1,0 +1,8 @@
+# O que o tools/audio.py precisa para gerar o áudio com o Qwen3-TTS.
+# Instale antes o PyTorch com CUDA (docs/AUDIO.md, seção 2): no Windows, o
+# PyTorch que vem junto com estes pacotes não usa a placa de vídeo.
+# O script foi escrito e testado com a versão 0.1.1 do qwen-tts.
+qwen-tts==0.1.1
+soundfile
+# Voz da narradora (pf_dora). Funciona só com o processador.
+kokoro-onnx==0.4.9

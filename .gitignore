@@ -1,0 +1,26 @@
+# Local graph / tool caches
+/graft/
+.ignore
+
+# Áudios: ficam hospedados fora do repositório (ver docs/AUDIO.md).
+/audios/
+
+# Chaves de serviços (nunca sobem para o repositório público)
+.env
+.env.*
+
+# Python
+__pycache__/
+*.pyc
+
+# Arquivos de trabalho da produção das aulas
+/_producao/
+
+# Ambiente do Python para gerar o áudio e opções de voz ainda não escolhidas
+/.venv-audio/
+/.venv*/
+/vozes/qwen/opcoes/
+# Modelo da narradora, baixado na primeira geração
+/vozes/kokoro/
+# Áudios de terceiros usados só como referência, e o que o Kaggle devolve
+/kaggle/

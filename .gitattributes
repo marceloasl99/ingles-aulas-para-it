@@ -1,0 +1,6 @@
+# Gravações e áudios são binários: o Git não mexe nas quebras de linha deles.
+*.wav binary
+*.mp3 binary
+*.png binary
+*.ico binary
+*.sh text eol=lf

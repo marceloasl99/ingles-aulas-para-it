@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#0f223d" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0b1320" media="(prefers-color-scheme: dark)">
+  <meta name="description" content="Curso de inglês avançado em áudio para brasileiros de TI, automação industrial (OT), cibersegurança, IA e liderança. 100 aulas (80% EUA / 20% Reino Unido).">
+  <title>Inglês Avançado para IT/OT: curso em áudio</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231b3a6b'/%3E%3Crect y='12' width='32' height='8' fill='%23fff'/%3E%3Crect y='14' width='32' height='4' fill='%23c8102e'/%3E%3Crect x='12' width='8' height='32' fill='%23fff'/%3E%3Crect x='14' width='4' height='32' fill='%23c8102e'/%3E%3C/svg%3E">
+  <link rel="preload" href="assets/fontes/barlow-condensed-700.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/estilo.css">
+</head>
+<body class="na-lista">
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="topo">
+    <div class="topo-dentro">
+      <a class="marca" href="#lista">
+        <span class="bandeira" aria-hidden="true"></span>
+        <span>Inglês Avançado IT/OT</span>
+      </a>
+      <a class="topo-link" href="#lista">100 aulas</a>
+    </div>
+  </header>
+
+  <main id="conteudo" tabindex="-1">
+    <p id="carregando" class="aviso largura" role="status">Carregando as aulas…</p>
+    <noscript><p class="aviso largura">Este site precisa de JavaScript para mostrar as aulas.</p></noscript>
+
+    <!-- Lista -->
+    <section id="vista-lista" hidden aria-labelledby="titulo-curso">
+      <div class="painel">
+        <div class="painel-dentro largura">
+          <div class="abertura">
+            <h1 id="titulo-curso">Inglês avançado para quem atua com IT/OT, IA e liderança</h1>
+            <p class="chamada">Curso em áudio, 100 aulas direto no nível B2+/C1–C2. Conduzido em inglês americano com contrastes britânicos e resumo de uma página.</p>
+            <ul class="fatos" aria-label="Resumo do curso">
+              <li><b>100</b> aulas</li>
+              <li><b>10</b> módulos</li>
+              <li><b>~29h</b> de áudio</li>
+              <li><b>80%</b> US · <b>20%</b> UK</li>
+            </ul>
+            <a id="continuar" class="continuar" hidden></a>
+            <div class="progresso">
+              <p id="progresso-texto"></p>
+              <progress id="progresso-barra" max="100" value="0" aria-labelledby="progresso-texto"></progress>
+            </div>
+          </div>
+          <nav id="mapa" class="mapa" aria-label="Mapa do curso: 3 trilhas avançadas e 10 módulos"></nav>
+        </div>
+      </div>
+
+      <div class="largura">
+        <details class="sobre">
+          <summary>Como funciona o curso</summary>
+          <div class="sobre-dentro">
+            <ol class="passos">
+              <li><b>Ouça a aula.</b> Pensada para o trajeto diário. Quando a Emma pedir, responda e repita em voz alta.</li>
+              <li><b>Leia o resumo.</b> Cada aula traz uma folha de 1 página pronta para revisar ou salvar em PDF.</li>
+              <li><b>Siga o roteiro.</b> Tudo o que é falado está escrito, com distinção visual entre inglês americano e britânico.</li>
+            </ol>
+            <h3>Quem fala</h3>
+            <ul class="elenco">
+              <li class="voz-narrador"><span aria-hidden="true">D</span><div><b>Dora</b>Notas curtas em português (até 10%)</div></li>
+              <li class="voz-emma"><span aria-hidden="true">E</span><div><b>Emma</b>Inglês americano, conduz as aulas</div></li>
+              <li class="voz-mark"><span aria-hidden="true">M</span><div><b>Mark</b>Engenheiro OT americano, nos diálogos</div></li>
+              <li class="voz-oliver"><span aria-hidden="true">O</span><div><b>Oliver</b>Inglês britânico de Londres, nos contrastes</div></li>
+            </ul>
+            <p class="nota">Áudio preparado para Kokoro / Qwen3-TTS a partir dos roteiros. Recomenda-se revisão final por falantes nativos.</p>
+          </div>
+        </details>
+
+        <h2 id="titulo-lista" class="titulo-lista" tabindex="-1">Aulas</h2>
+
+        <form id="filtros" class="filtros" role="search">
+          <label class="so-leitor" for="busca">Buscar aula por título ou número</label>
+          <input id="busca" type="search" placeholder="Buscar por título ou número" autocomplete="off" enterkeyhint="search">
+          <div class="fichas" role="group" aria-label="Filtrar por trilha">
+            <button type="button" class="ficha" data-fase="0" aria-pressed="true">Todas</button>
+            <button type="button" class="ficha" data-fase="1" aria-pressed="false">Precisão C1</button>
+            <button type="button" class="ficha" data-fase="2" aria-pressed="false">IT/OT & Cyber</button>
+            <button type="button" class="ficha" data-fase="3" aria-pressed="false">IA & Liderança</button>
+          </div>
+          <label class="so-leitor" for="filtro-modulo">Filtrar por módulo</label>
+          <select id="filtro-modulo"></select>
+          <label class="alternar">
+            <input id="so-disponiveis" type="checkbox">
+            <span>Só aulas disponíveis</span>
+          </label>
+        </form>
+
+        <p id="resultado" class="so-leitor" role="status"></p>
+        <div id="lista-aulas"></div>
+      </div>
+    </section>
+
+    <!-- Aula -->
+    <article id="vista-aula" class="largura leitura" hidden>
+      <a class="voltar" href="#lista">Todas as aulas</a>
+
+      <header class="cabeca-aula">
+        <span id="aula-placa" class="placa" aria-hidden="true"></span>
+        <div>
+          <h1 id="aula-titulo" tabindex="-1"></h1>
+          <p id="aula-detalhe" class="detalhe"></p>
+          <p id="aula-meta" class="meta"></p>
+        </div>
+      </header>
+
+      <button id="ouvir-esta" type="button" class="botao ouvir-esta" hidden>Ouvir esta aula</button>
+
+      <div class="acoes">
+        <a id="anterior" class="botao">Anterior</a>
+        <button id="concluir" type="button" class="botao concluir" aria-pressed="false">Marcar como concluída</button>
+        <a id="proxima" class="botao">Próxima</a>
+      </div>
+
+      <div class="abas" role="tablist" aria-label="Material da aula">
+        <button type="button" role="tab" id="aba-resumo" aria-controls="painel-resumo" aria-selected="true">Resumo (1 pág.)</button>
+        <button type="button" role="tab" id="aba-roteiro" aria-controls="painel-roteiro" aria-selected="false" tabindex="-1">Roteiro</button>
+      </div>
+
+      <section id="painel-resumo" role="tabpanel" aria-labelledby="aba-resumo">
+        <button id="imprimir" type="button" class="botao imprimir" hidden>Imprimir / salvar PDF</button>
+        <div id="folha" class="folha"></div>
+      </section>
+      <section id="painel-roteiro" role="tabpanel" aria-labelledby="aba-roteiro" hidden>
+        <div id="roteiro" class="roteiro"></div>
+      </section>
+    </article>
+  </main>
+
+  <footer class="rodape largura">
+    <a href="https://github.com/marceloasl99/-ingles-aulas-para-it" rel="noopener">Código e roteiros no GitHub</a>
+    <button id="zerar" type="button" class="botao-texto">Zerar progresso</button>
+  </footer>
+
+  <aside id="player" class="player" aria-label="Player de áudio" hidden>
+    <div class="player-dentro">
+      <div class="player-info">
+        <a id="player-titulo" class="player-titulo"></a>
+        <p id="player-status" class="player-status" role="status"></p>
+      </div>
+      <div class="player-tempo">
+        <span id="tempo-atual">0:00</span>
+        <input id="barra" type="range" min="0" max="0" step="1" value="0" aria-label="Posição no áudio" disabled>
+        <span id="tempo-total">--:--</span>
+      </div>
+      <div class="player-botoes">
+        <button id="velocidade" type="button" class="controle" disabled>1×</button>
+        <button id="voltar15" type="button" class="controle" aria-label="Voltar 15 segundos" disabled>−15</button>
+        <button id="tocar" type="button" class="controle tocar" aria-label="Tocar" disabled>
+          <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" focusable="false">
+            <path class="ic-tocar" d="M7 4.5v15l13-7.5z"/>
+            <path class="ic-pausar" d="M6 5h4.5v14H6zM13.5 5H18v14h-4.5z"/>
+          </svg>
+        </button>
+        <button id="avancar15" type="button" class="controle" aria-label="Avançar 15 segundos" disabled>+15</button>
+      </div>
+    </div>
+    <audio id="audio" preload="metadata"></audio>
+  </aside>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>
