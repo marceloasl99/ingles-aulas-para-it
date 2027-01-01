@@ -6,26 +6,27 @@
 
 <p align="center">
   <strong>🇺🇸🇬🇧 Inglês Avançado em Áudio para IT/OT</strong><br/>
-  Curso aberto e gratuito de inglês exclusivamente avançado (<b>B2+ / C1–C2</b>) para brasileiros, em <b>100 aulas (~29 horas de áudio)</b>.<br/>
+  Curso aberto e gratuito de inglês exclusivamente avançado (<b>B2+ / C1–C2</b>) para brasileiros, em <b>100 aulas (26,35 horas de áudio)</b>.<br/>
   Foco no <b>inglês americano (80%)</b> com contrastes do <b>inglês britânico (20%)</b>, aplicado a TI, automação industrial (OT), redes, cibersegurança, IA e liderança.
 </p>
 
 <p align="center">
   <a href="https://marceloasl99.github.io/ingles-aulas-para-it/"><img src="https://img.shields.io/badge/▶️%20Abrir%20o%20Curso-GitHub%20Pages-0f223d?style=for-the-badge" alt="Abrir o curso" /></a>
   &nbsp;
-  <img src="https://img.shields.io/badge/🎧%20Áudios-Em%20preparação%20(100%20roteiros%20prontos)-e39b00?style=for-the-badge" alt="Áudios em preparação" />
+  <a href="https://github.com/marceloasl99/ingles-aulas-para-it/releases/tag/audios-v1"><img src="https://img.shields.io/badge/🎧%20Baixar%20Áudios-100%20MP3s-e39b00?style=for-the-badge" alt="Baixar áudios" /></a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Aulas-100%20(~29h)-1f9d6e" alt="100 aulas" />
+  <img src="https://img.shields.io/badge/Aulas-100%20(26%2C35h)-1f9d6e" alt="100 aulas" />
   <img src="https://img.shields.io/badge/Nível-B2%2B%20%2F%20C1–C2-0f223d" alt="B2+ / C1-C2" />
   <img src="https://img.shields.io/badge/Narradora-Kokoro%20(pf__dora)-2563eb" alt="Kokoro" />
   <img src="https://img.shields.io/badge/Inglês-Qwen3--TTS%201.7B-6d28d9" alt="Qwen3-TTS" />
   <img src="https://img.shields.io/badge/Conferência-Whisper%20large--v3--turbo-0d9488" alt="Whisper" />
+  <img src="https://img.shields.io/badge/GPU-Kaggle%20T4%20×2-20beff?logo=kaggle&logoColor=white" alt="Kaggle" />
   <a href="LICENSE"><img src="https://img.shields.io/badge/Licença-MIT-181717" alt="Licença MIT" /></a>
 </p>
 
-> ⚠️ **Sobre as vozes e revisão.** As 4 vozes serão geradas por computador (Kokoro e Qwen3-TTS) e conferidas automaticamente com Whisper. Os 100 roteiros já passaram por 2 rodadas de revisão editorial e validação automática, mas nenhum falante nativo (`en-US` / `en-GB`) revisou ainda o curso inteiro: correções são muito bem-vindas via *issue* ou *pull request*.
+> ⚠️ **Sobre as vozes e revisão.** As 4 vozes são geradas por computador (Kokoro e Qwen3-TTS) e conferidas automaticamente com Whisper (média de **99,4%** de fidelidade ao roteiro). Os 100 roteiros já passaram por 2 rodadas de revisão editorial e validação automática, mas nenhum falante nativo (`en-US` / `en-GB`) revisou ainda o curso inteiro: correções são muito bem-vindas via *issue* ou *pull request*.
 
 ---
 
@@ -38,6 +39,7 @@
 - [Como rodar localmente](#-como-rodar-localmente)
 - [Pipeline de áudio preparado](#-pipeline-de-áudio-preparado)
 - [Scripts principais](#-scripts-principais)
+- [Hospedagem dos áudios](#-hospedagem-dos-áudios)
 - [Licença](#-licença)
 - [English version (recolhido)](#-english-version)
 
@@ -52,8 +54,9 @@ Documentos: [Grade (100 aulas)](PLANO_CURSO.md) · [Guia de estilo](docs/GUIA_DE
 | Grade das 100 aulas | Pronta ([`PLANO_CURSO.md`](PLANO_CURSO.md)) |
 | Roteiro e teoria (1 pág.) das 100 aulas | **100 / 100 prontos, revisados (2 rodadas) e validados** (`0 erros, 0 avisos`, `500/500` frases de ouro sincronizadas) |
 | Site com player e teoria | Pronto, responsivo para celular e modo escuro |
-| Vozes (Dora, Emma, Mark, Oliver) | Próxima etapa — geração e aprovação pelo ouvido (Kokoro + Qwen3-TTS) |
-| Áudios das 100 aulas | A gerar (~29 h previstas, 128 kbps mono; o site mostra "Áudio em breve" enquanto não publicados) |
+| Vozes (Dora, Emma, Mark, Oliver) | Aprovadas pelo ouvido (Kokoro + Qwen3-TTS, [`colab/VOZES.md`](colab/VOZES.md)) |
+| Áudios das 100 aulas | **100 / 100 prontos** (1,52 GB, **26,35 h**, 128 kbps mono, Whisper média **99,4%**) |
+| Publicação dos áudios | **GitHub Releases (`audios-v1`)** ativo + fallback automático para **Internet Archive** |
 | Revisão por falantes nativos | Em aberto ([`docs/REVISAO.md`](docs/REVISAO.md)) |
 
 ---
@@ -135,6 +138,11 @@ Toda a geração de áudio foi desenhada para rodar de forma reprodutível a par
 | :--- | :--- |
 | [`tools/curso.py`](tools/curso.py) | Valida os 100 roteiros/apoios, gera `aulas.json`, prepara `audios/_envio/` e confere arquivos online |
 | [`tools/audio.py`](tools/audio.py) | Pipeline completo de síntese (Kokoro + Qwen3-TTS + fallback Gemini), léxico, cache, Whisper e montagem MP3 |
+| [`colab/kaggle/enviar.py`](colab/kaggle/enviar.py) | Empacota código/vozes em dataset privado, dispara blocos no Kaggle e baixa os ZIPs para `audios/_cache/` |
+| [`colab/kaggle/aulas.py`](colab/kaggle/aulas.py) | Orquestrador executado dentro do Kaggle que divide as aulas entre as 2 GPUs T4 |
+| [`colab/kaggle/falas_en.py`](colab/kaggle/falas_en.py) | Gera e conta falas separadamente por grupo (inglês ou narradora) |
+| [`colab/kaggle/aprovacao.py`](colab/kaggle/aprovacao.py) | Gera as referências limpas e amostras de aprovação das 4 vozes |
+| [`colab/publicar.py`](colab/publicar.py) | Sobe os 100 MP3s no GitHub Releases (`audios-v1`) e no Internet Archive (`ingles-audio-it-ot`) |
 
 Comandos úteis:
 
@@ -144,6 +152,17 @@ python tools/curso.py validar 1      # confere só a aula 001
 python tools/curso.py indice         # atualiza aulas.json
 python tools/audio.py ambiente       # confere Python, ffmpeg, GPU, Kokoro e Qwen3-TTS
 ```
+
+---
+
+## ☁️ Hospedagem dos áudios
+
+Os 100 MP3s somam **1,52 GB** (acima do limite de 1 GB do GitHub Pages). Por isso ficam hospedados fora do branch principal, com **fallback automático** configurado em [`config.json`](config.json):
+
+1. **GitHub Releases (`audios-v1`):** `https://github.com/marceloasl99/ingles-aulas-para-it/releases/download/audios-v1/`
+2. **Internet Archive (espelho):** `https://archive.org/download/ingles-audio-it-ot/`
+
+Se o primeiro servidor falhar, o player em [`assets/app.js`](assets/app.js) troca automaticamente para o próximo e retoma do mesmo segundo.
 
 ---
 
@@ -164,7 +183,7 @@ Este projeto é distribuído sob a [licença MIT](LICENSE) — uso, cópia, modi
 
 <p align="center">
   <strong>🇺🇸🇬🇧 Advanced English in Audio for IT/OT</strong><br/>
-  Open-source, free advanced-only (<b>B2+ / C1–C2</b>) English audio course for Brazilian Portuguese speakers — <b>100 lessons (~29 hours of audio)</b>.<br/>
+  Open-source, free advanced-only (<b>B2+ / C1–C2</b>) English audio course for Brazilian Portuguese speakers — <b>100 lessons (26.35 hours of audio)</b>.<br/>
   Focused on <b>American English (80%)</b> contrasted with <b>British English (20%)</b>, applied to IT, OT/industrial automation, networking, cybersecurity, AI governance, and leadership.
 </p>
 
@@ -180,7 +199,8 @@ Every lesson follows the same 5 blocks: concept of the day, examples & US/UK con
 ### Pipeline & status
 - **Scripts & cheat sheets:** 100 / 100 ready, reviewed (2 rounds), validated (`0 errors, 0 warnings`), with `500/500` golden phrases matched verbatim.
 - **Web player:** ready (`index.html` + `assets/`), responsive, dark mode, offline progress via `localStorage`.
-- **Audio generation (next step):** **Kokoro (`pf_dora`, Apache 2.0)** on CPU for brief Brazilian Portuguese notes; **Qwen3-TTS `1.7B-Base`** for Emma (`en-US`), Mark (`en-US`), and Oliver (`en-GB`); Whisper (`whisper-large-v3-turbo`) automated QA; `ffmpeg` normalization (`-19 LUFS`, `-1.5 dB` peak, 128 kbps mono, 44.1 kHz).
+- **Audio generation (100 / 100 complete — 1.52 GB, 26.35 h):** **Kokoro (`pf_dora`, Apache 2.0)** on CPU for brief Brazilian Portuguese notes (324 unique utterances); **Qwen3-TTS `1.7B-Base`** in `float32` on Kaggle **2× T4 GPUs** for Emma (`en-US`), Mark (`en-US`), and Oliver (`en-GB`) (8,619 unique utterances); Whisper (`whisper-large-v3-turbo`) QA averaging **99.4%** script match; `ffmpeg` normalization (`-19 LUFS`, `-1.5 dB` peak, 128 kbps mono, 44.1 kHz).
+- **Dual-host audio fallback:** all 100 MP3s are hosted on **GitHub Releases (`audios-v1`)** with automatic failover to **Internet Archive (`ingles-audio-it-ot`)** configured in `config.json` and handled seamlessly by `assets/app.js`.
 
 ### License
 Released under the [MIT License](LICENSE). Third-party components keep their respective licenses (Barlow font: OFL; Kokoro: Apache 2.0; Qwen3-TTS: original project license).

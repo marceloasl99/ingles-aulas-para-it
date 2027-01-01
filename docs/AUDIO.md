@@ -83,13 +83,60 @@ Caso alguma sigla seja lida de modo estranho pelo TTS escolhido, adicione a
 entrada correspondente no léxico de pronúncia antes de regerar apenas as falas
 afetadas (o cache em `audios/_cache/` invalida só os trechos alterados).
 
-## 6. Hospedagem dos áudios
+## 6. Como gerar no Kaggle (2× T4 + Kokoro CPU)
 
-Os áudios podem ser publicados em Internet Archive, Cloudflare R2, S3 ou GitHub
-Releases. Atualize `config.json`:
+O pipeline distribuído fica em `colab/kaggle/` e permite gerar todas as 100
+aulas sem GPU local paga:
+
+1. **Autenticação Kaggle:** a CLI `kaggle` lê as credenciais em
+   `~/.kaggle/credentials.json` (OAuth). No Windows, se rodar em um perfil
+   isolado, defina `USERPROFILE`, `HOME` e `KAGGLE_CONFIG_DIR` apontando para a
+   pasta que contém `.kaggle` (já tratado automaticamente em `env_kaggle()` no
+   `colab/kaggle/enviar.py`).
+2. **Enviar código e vozes aprovadas (dataset privado):**
+   ```bash
+   python colab/kaggle/enviar.py preparar
+   ```
+   Envia `tools/audio.py`, `tools/curso.py`, `docs/AUDIO.md`,
+   `colab/kaggle/falas_en.py` e `vozes/qwen/*.{wav,txt}` para o dataset privado
+   `marceloasl99/curso-ingles-entrada`.
+3. **Gerar a narradora (CPU, Kokoro `pf_dora`, sem gastar cota de GPU):**
+   ```bash
+   python -u colab/kaggle/enviar.py narradora --aulas todas --bloco 100 --juntos 1
+   ```
+4. **Gerar as falas em inglês (2× T4 GPU, Qwen3-TTS `1.7B-Base` em `float32`):**
+   ```bash
+   python -u colab/kaggle/enviar.py ingles --aulas todas --bloco 25 --juntos 2
+   ```
+   - Cada kernel divide as aulas entre as **2 GPUs T4** (`CUDA_VISIBLE_DEVICES=0` e `1`).
+   - Usa **`float32`** (em `float16`, a T4 entra em loops de repetição em falas longas) e `lote=4`.
+   - Roda conferência automática com `whisper-large-v3-turbo` (`conferir --descartar`), regera o que ficar abaixo de 80% de semelhança e baixa os ZIPs para `audios/_cache/`.
+   - Para criar novas vozes do zero, veja `colab/kaggle/aprovacao.py` (`Qwen3-TTS-12Hz-1.7B-VoiceDesign` → referência `.wav`/`.txt` → `1.7B-Base`).
+5. **Montar os MP3s localmente e publicar:**
+   ```bash
+   python -u tools/audio.py gerar todas
+   python -u tools/curso.py envio
+   python -u colab/publicar.py
+   python tools/curso.py indice
+   python tools/curso.py online
+   ```
+
+## 7. Hospedagem dos áudios
+
+Os áudios são publicados no **GitHub Releases (`audios-v1`)** com espelho
+automático no **Internet Archive (`ingles-audio-it-ot`)**. O player web em
+`assets/app.js` lê `audioBases` em `config.json` e troca de servidor
+automaticamente se o primeiro falhar:
 
 ```json
-{ "audioBase": "https://seu-endereco-publico/ingles-itot/" }
+{
+  "audioBase": "https://github.com/marceloasl99/ingles-aulas-para-it/releases/download/audios-v1/",
+  "audioBases": [
+    "https://github.com/marceloasl99/ingles-aulas-para-it/releases/download/audios-v1/",
+    "https://archive.org/download/ingles-audio-it-ot/"
+  ],
+  "audioPastas": false
+}
 ```
 
 Rode `python tools/curso.py online` para comparar arquivos locais e publicados,

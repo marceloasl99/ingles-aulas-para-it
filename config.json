@@ -1,1 +1,8 @@
-{ "audioBase": "audios/" }
+{
+  "audioBase": "https://github.com/marceloasl99/ingles-aulas-para-it/releases/download/audios-v1/",
+  "audioBases": [
+    "https://github.com/marceloasl99/ingles-aulas-para-it/releases/download/audios-v1/",
+    "https://archive.org/download/ingles-audio-it-ot/"
+  ],
+  "audioPastas": false
+}

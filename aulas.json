@@ -105,7 +105,7 @@
    "roteiro": "roteiros/modulo-01/aula-001-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-01/aula-001.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 17
   },
   {
@@ -118,7 +118,7 @@
    "roteiro": "roteiros/modulo-01/aula-002-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-01/aula-002.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 18
   },
   {
@@ -131,7 +131,7 @@
    "roteiro": "roteiros/modulo-01/aula-003-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-01/aula-003.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 17
   },
   {
@@ -144,7 +144,7 @@
    "roteiro": "roteiros/modulo-01/aula-004-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-01/aula-004.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 18
   },
   {
@@ -157,7 +157,7 @@
    "roteiro": "roteiros/modulo-01/aula-005-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-01/aula-005.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 18
   },
   {
@@ -170,7 +170,7 @@
    "roteiro": "roteiros/modulo-01/aula-006-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-01/aula-006.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 18
   },
   {
@@ -183,7 +183,7 @@
    "roteiro": "roteiros/modulo-01/aula-007-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-01/aula-007.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 17
   },
   {
@@ -196,7 +196,7 @@
    "roteiro": "roteiros/modulo-01/aula-008-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-01/aula-008.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 18
   },
   {
@@ -209,7 +209,7 @@
    "roteiro": "roteiros/modulo-01/aula-009-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-01/aula-009.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 17
   },
   {
@@ -222,7 +222,7 @@
    "roteiro": "roteiros/modulo-01/aula-010-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-01/aula-010.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 17
   },
   {
@@ -235,7 +235,7 @@
    "roteiro": "roteiros/modulo-02/aula-011-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-02/aula-011.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 18
   },
   {
@@ -248,7 +248,7 @@
    "roteiro": "roteiros/modulo-02/aula-012-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-02/aula-012.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 17
   },
   {
@@ -261,7 +261,7 @@
    "roteiro": "roteiros/modulo-02/aula-013-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-02/aula-013.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 17
   },
   {
@@ -274,7 +274,7 @@
    "roteiro": "roteiros/modulo-02/aula-014-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-02/aula-014.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 17
   },
   {
@@ -287,7 +287,7 @@
    "roteiro": "roteiros/modulo-02/aula-015-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-02/aula-015.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 17
   },
   {
@@ -300,7 +300,7 @@
    "roteiro": "roteiros/modulo-02/aula-016-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-02/aula-016.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 17
   },
   {
@@ -313,7 +313,7 @@
    "roteiro": "roteiros/modulo-02/aula-017-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-02/aula-017.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 17
   },
   {
@@ -326,7 +326,7 @@
    "roteiro": "roteiros/modulo-02/aula-018-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-02/aula-018.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 17
   },
   {
@@ -339,7 +339,7 @@
    "roteiro": "roteiros/modulo-02/aula-019-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-02/aula-019.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 17
   },
   {
@@ -352,7 +352,7 @@
    "roteiro": "roteiros/modulo-02/aula-020-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-02/aula-020.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 17
   },
   {
@@ -365,7 +365,7 @@
    "roteiro": "roteiros/modulo-03/aula-021-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-03/aula-021.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 17
   },
   {
@@ -378,7 +378,7 @@
    "roteiro": "roteiros/modulo-03/aula-022-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-03/aula-022.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 17
   },
   {
@@ -391,7 +391,7 @@
    "roteiro": "roteiros/modulo-03/aula-023-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-03/aula-023.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 17
   },
   {
@@ -404,7 +404,7 @@
    "roteiro": "roteiros/modulo-03/aula-024-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-03/aula-024.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 17
   },
   {
@@ -417,7 +417,7 @@
    "roteiro": "roteiros/modulo-03/aula-025-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-03/aula-025.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 18
   },
   {
@@ -430,7 +430,7 @@
    "roteiro": "roteiros/modulo-03/aula-026-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-03/aula-026.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 18
   },
   {
@@ -443,7 +443,7 @@
    "roteiro": "roteiros/modulo-03/aula-027-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-03/aula-027.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 16
   },
   {
@@ -456,7 +456,7 @@
    "roteiro": "roteiros/modulo-03/aula-028-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-03/aula-028.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 16
   },
   {
@@ -469,7 +469,7 @@
    "roteiro": "roteiros/modulo-03/aula-029-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-03/aula-029.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 17
   },
   {
@@ -482,7 +482,7 @@
    "roteiro": "roteiros/modulo-03/aula-030-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-03/aula-030.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 16
   },
   {
@@ -495,7 +495,7 @@
    "roteiro": "roteiros/modulo-04/aula-031-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-04/aula-031.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 18
   },
   {
@@ -508,7 +508,7 @@
    "roteiro": "roteiros/modulo-04/aula-032-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-04/aula-032.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 18
   },
   {
@@ -521,7 +521,7 @@
    "roteiro": "roteiros/modulo-04/aula-033-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-04/aula-033.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 17
   },
   {
@@ -534,7 +534,7 @@
    "roteiro": "roteiros/modulo-04/aula-034-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-04/aula-034.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 18
   },
   {
@@ -547,7 +547,7 @@
    "roteiro": "roteiros/modulo-04/aula-035-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-04/aula-035.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 18
   },
   {
@@ -560,7 +560,7 @@
    "roteiro": "roteiros/modulo-04/aula-036-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-04/aula-036.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 19
   },
   {
@@ -573,7 +573,7 @@
    "roteiro": "roteiros/modulo-04/aula-037-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-04/aula-037.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 18
   },
   {
@@ -586,7 +586,7 @@
    "roteiro": "roteiros/modulo-04/aula-038-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-04/aula-038.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 17
   },
   {
@@ -599,7 +599,7 @@
    "roteiro": "roteiros/modulo-04/aula-039-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-04/aula-039.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 17
   },
   {
@@ -612,7 +612,7 @@
    "roteiro": "roteiros/modulo-04/aula-040-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-04/aula-040.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 19
   },
   {
@@ -625,7 +625,7 @@
    "roteiro": "roteiros/modulo-05/aula-041-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-05/aula-041.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 18
   },
   {
@@ -638,7 +638,7 @@
    "roteiro": "roteiros/modulo-05/aula-042-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-05/aula-042.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 17
   },
   {
@@ -651,7 +651,7 @@
    "roteiro": "roteiros/modulo-05/aula-043-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-05/aula-043.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 17
   },
   {
@@ -664,7 +664,7 @@
    "roteiro": "roteiros/modulo-05/aula-044-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-05/aula-044.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 17
   },
   {
@@ -677,7 +677,7 @@
    "roteiro": "roteiros/modulo-05/aula-045-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-05/aula-045.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 18
   },
   {
@@ -690,7 +690,7 @@
    "roteiro": "roteiros/modulo-05/aula-046-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-05/aula-046.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 17
   },
   {
@@ -703,7 +703,7 @@
    "roteiro": "roteiros/modulo-05/aula-047-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-05/aula-047.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 17
   },
   {
@@ -716,7 +716,7 @@
    "roteiro": "roteiros/modulo-05/aula-048-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-05/aula-048.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 17
   },
   {
@@ -729,7 +729,7 @@
    "roteiro": "roteiros/modulo-05/aula-049-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-05/aula-049.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 16
   },
   {
@@ -742,7 +742,7 @@
    "roteiro": "roteiros/modulo-05/aula-050-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-05/aula-050.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 17
   },
   {
@@ -755,7 +755,7 @@
    "roteiro": "roteiros/modulo-06/aula-051-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-06/aula-051.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 18
   },
   {
@@ -768,7 +768,7 @@
    "roteiro": "roteiros/modulo-06/aula-052-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-06/aula-052.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 18
   },
   {
@@ -781,7 +781,7 @@
    "roteiro": "roteiros/modulo-06/aula-053-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-06/aula-053.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 18
   },
   {
@@ -794,7 +794,7 @@
    "roteiro": "roteiros/modulo-06/aula-054-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-06/aula-054.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 18
   },
   {
@@ -807,7 +807,7 @@
    "roteiro": "roteiros/modulo-06/aula-055-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-06/aula-055.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 18
   },
   {
@@ -820,7 +820,7 @@
    "roteiro": "roteiros/modulo-06/aula-056-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-06/aula-056.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 17
   },
   {
@@ -833,7 +833,7 @@
    "roteiro": "roteiros/modulo-06/aula-057-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-06/aula-057.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 17
   },
   {
@@ -846,7 +846,7 @@
    "roteiro": "roteiros/modulo-06/aula-058-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-06/aula-058.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 17
   },
   {
@@ -859,7 +859,7 @@
    "roteiro": "roteiros/modulo-06/aula-059-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-06/aula-059.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 17
   },
   {
@@ -872,7 +872,7 @@
    "roteiro": "roteiros/modulo-06/aula-060-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-06/aula-060.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 18
   },
   {
@@ -885,7 +885,7 @@
    "roteiro": "roteiros/modulo-07/aula-061-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-07/aula-061.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 18
   },
   {
@@ -898,7 +898,7 @@
    "roteiro": "roteiros/modulo-07/aula-062-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-07/aula-062.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 17
   },
   {
@@ -911,7 +911,7 @@
    "roteiro": "roteiros/modulo-07/aula-063-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-07/aula-063.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 17
   },
   {
@@ -924,7 +924,7 @@
    "roteiro": "roteiros/modulo-07/aula-064-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-07/aula-064.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 18
   },
   {
@@ -937,7 +937,7 @@
    "roteiro": "roteiros/modulo-07/aula-065-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-07/aula-065.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 17
   },
   {
@@ -950,7 +950,7 @@
    "roteiro": "roteiros/modulo-07/aula-066-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-07/aula-066.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 18
   },
   {
@@ -963,7 +963,7 @@
    "roteiro": "roteiros/modulo-07/aula-067-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-07/aula-067.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 18
   },
   {
@@ -976,7 +976,7 @@
    "roteiro": "roteiros/modulo-07/aula-068-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-07/aula-068.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 17
   },
   {
@@ -989,7 +989,7 @@
    "roteiro": "roteiros/modulo-07/aula-069-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-07/aula-069.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 17
   },
   {
@@ -1002,7 +1002,7 @@
    "roteiro": "roteiros/modulo-07/aula-070-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-07/aula-070.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 17
   },
   {
@@ -1015,7 +1015,7 @@
    "roteiro": "roteiros/modulo-08/aula-071-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-08/aula-071.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 18
   },
   {
@@ -1028,7 +1028,7 @@
    "roteiro": "roteiros/modulo-08/aula-072-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-08/aula-072.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 18
   },
   {
@@ -1041,7 +1041,7 @@
    "roteiro": "roteiros/modulo-08/aula-073-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-08/aula-073.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 17
   },
   {
@@ -1054,7 +1054,7 @@
    "roteiro": "roteiros/modulo-08/aula-074-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-08/aula-074.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 18
   },
   {
@@ -1067,7 +1067,7 @@
    "roteiro": "roteiros/modulo-08/aula-075-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-08/aula-075.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 18
   },
   {
@@ -1080,7 +1080,7 @@
    "roteiro": "roteiros/modulo-08/aula-076-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-08/aula-076.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 18
   },
   {
@@ -1093,7 +1093,7 @@
    "roteiro": "roteiros/modulo-08/aula-077-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-08/aula-077.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 17
   },
   {
@@ -1106,7 +1106,7 @@
    "roteiro": "roteiros/modulo-08/aula-078-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-08/aula-078.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 17
   },
   {
@@ -1119,7 +1119,7 @@
    "roteiro": "roteiros/modulo-08/aula-079-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-08/aula-079.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 17
   },
   {
@@ -1132,7 +1132,7 @@
    "roteiro": "roteiros/modulo-08/aula-080-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-08/aula-080.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 17
   },
   {
@@ -1145,7 +1145,7 @@
    "roteiro": "roteiros/modulo-09/aula-081-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-09/aula-081.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 18
   },
   {
@@ -1158,7 +1158,7 @@
    "roteiro": "roteiros/modulo-09/aula-082-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-09/aula-082.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 17
   },
   {
@@ -1171,7 +1171,7 @@
    "roteiro": "roteiros/modulo-09/aula-083-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-09/aula-083.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 17
   },
   {
@@ -1184,7 +1184,7 @@
    "roteiro": "roteiros/modulo-09/aula-084-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-09/aula-084.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 17
   },
   {
@@ -1197,7 +1197,7 @@
    "roteiro": "roteiros/modulo-09/aula-085-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-09/aula-085.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 17
   },
   {
@@ -1210,7 +1210,7 @@
    "roteiro": "roteiros/modulo-09/aula-086-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-09/aula-086.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 18
   },
   {
@@ -1223,7 +1223,7 @@
    "roteiro": "roteiros/modulo-09/aula-087-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-09/aula-087.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 17
   },
   {
@@ -1236,7 +1236,7 @@
    "roteiro": "roteiros/modulo-09/aula-088-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-09/aula-088.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 18
   },
   {
@@ -1249,7 +1249,7 @@
    "roteiro": "roteiros/modulo-09/aula-089-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-09/aula-089.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 17
   },
   {
@@ -1262,7 +1262,7 @@
    "roteiro": "roteiros/modulo-09/aula-090-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-09/aula-090.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 18
   },
   {
@@ -1275,7 +1275,7 @@
    "roteiro": "roteiros/modulo-10/aula-091-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-10/aula-091.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 19
   },
   {
@@ -1288,7 +1288,7 @@
    "roteiro": "roteiros/modulo-10/aula-092-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-10/aula-092.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 18
   },
   {
@@ -1301,7 +1301,7 @@
    "roteiro": "roteiros/modulo-10/aula-093-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-10/aula-093.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 17
   },
   {
@@ -1314,7 +1314,7 @@
    "roteiro": "roteiros/modulo-10/aula-094-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-10/aula-094.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 18
   },
   {
@@ -1327,7 +1327,7 @@
    "roteiro": "roteiros/modulo-10/aula-095-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-10/aula-095.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 18
   },
   {
@@ -1340,7 +1340,7 @@
    "roteiro": "roteiros/modulo-10/aula-096-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-10/aula-096.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 18
   },
   {
@@ -1353,7 +1353,7 @@
    "roteiro": "roteiros/modulo-10/aula-097-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-10/aula-097.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 18
   },
   {
@@ -1366,7 +1366,7 @@
    "roteiro": "roteiros/modulo-10/aula-098-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-10/aula-098.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 18
   },
   {
@@ -1379,7 +1379,7 @@
    "roteiro": "roteiros/modulo-10/aula-099-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-10/aula-099.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 18
   },
   {
@@ -1392,7 +1392,7 @@
    "roteiro": "roteiros/modulo-10/aula-100-roteiro.md",
    "temRoteiro": true,
    "audio": "modulo-10/aula-100.mp3",
-   "temAudio": false,
+   "temAudio": true,
    "minutos": 18
   }
  ]

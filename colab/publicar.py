@@ -118,9 +118,14 @@ def subir_github(arquivos):
 
 
 def subir_ia(arquivos):
+    import os
     import internetarchive as ia
 
-    item = ia.get_item(IA_ITEM)
+    cfg_path = r"C:\Users\ma038\.config\internetarchive\ia.ini"
+    cfg_file = cfg_path if Path(cfg_path).exists() else None
+    if cfg_file:
+        os.environ.setdefault("IA_CONFIG_FILE", cfg_file)
+    item = ia.get_item(IA_ITEM, config_file=cfg_file)
     existentes = {f["name"]: int(f.get("size") or 0) for f in (item.files or [])}
     pendentes = [a for a in arquivos if existentes.get(a.name) != a.stat().st_size]
     print(f"Internet Archive {IA_ITEM}: {len(arquivos) - len(pendentes)} já ok, {len(pendentes)} para subir", flush=True)
@@ -139,7 +144,6 @@ def subir_ia(arquivos):
         "licenseurl": "https://opensource.org/licenses/MIT",
         "creator": "marceloasl99",
     }
-    mapa = {a.name: str(a) for a in pendentes}
     for i in range(0, len(pendentes), 10):
         lote = pendentes[i:i + 10]
         print(f"  IA lote {i + 1}-{i + len(lote)}/{len(pendentes)}...", flush=True)
@@ -151,6 +155,7 @@ def subir_ia(arquivos):
             retries_sleep=10,
             checksum=True,
             verbose=False,
+            config_file=cfg_file,
         )
         for r in resps:
             if r.status_code not in (200, 201):
