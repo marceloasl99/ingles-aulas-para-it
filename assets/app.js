@@ -183,6 +183,8 @@
   /* ---------- estado ---------- */
   let dados = null;
   let base = 'audios/';
+  let bases = ['audios/'];
+  let fonteIdx = 0;
   let emPastas = true;       // false: a hospedagem guarda os mp3 todos juntos, sem a pasta do módulo
   const porNumero = new Map();
   const concluidas = new Set(guarda.ler('concluidas', []));
@@ -509,7 +511,10 @@
   let falhou = false;      // desistiu de carregar sozinho; o botão de tocar tenta de novo
   let quisTocar = 0;       // hora do último pedido de tocar ou do último instante tocando
 
-  const endereco = (a) => base + (emPastas ? a.audio : a.audio.split('/').pop());
+  const endereco = (a, idx = fonteIdx) => {
+    const b = bases[idx] || base;
+    return b + (emPastas && !b.startsWith('http') ? a.audio : a.audio.split('/').pop());
+  };
 
   const relogio = (s) => {
     if (!Number.isFinite(s)) return '--:--';
@@ -535,11 +540,12 @@
     avisoPlayer = '';
     quedas = 0;
     falhou = false;
+    fonteIdx = 0;
     quisTocar = 0;
     retomar = posicao(a.n);
     audio.pause();
     if (temSom) {
-      audio.src = endereco(a);
+      audio.src = endereco(a, fonteIdx);
       audio.defaultPlaybackRate = velocidade;
       audio.playbackRate = velocidade;
     } else if (audio.hasAttribute('src')) {
@@ -584,16 +590,21 @@
     $('tempo-total').textContent = relogio(dur);
   }
 
-  /* Pede o arquivo de novo e volta ao ponto onde estava. Serve para queda de rede
-     e para hospedagem que entrega um endereço temporário, que vence depois de um tempo. */
-  function recarregar(voltarATocar) {
+  /* Pede o arquivo de novo e volta ao ponto onde estava. Se houver mais de um servidor
+     em config.json (audioBases), troca automaticamente para o próximo quando o atual falhar. */
+  function recarregar(voltarATocar, tentarProximaFonte) {
     const t = audio.currentTime || retomar;
     if (t > 0) {
       retomar = t;
       guarda.gravar('pos:' + noPlayer.n, Math.floor(t));
     }
-    avisoPlayer = 'Reconectando…';
-    audio.src = endereco(noPlayer);
+    if (tentarProximaFonte && bases.length > 1) {
+      fonteIdx = (fonteIdx + 1) % bases.length;
+      avisoPlayer = 'Trocando servidor…';
+    } else {
+      avisoPlayer = 'Reconectando…';
+    }
+    audio.src = endereco(noPlayer, fonteIdx);
     audio.defaultPlaybackRate = velocidade;
     audio.playbackRate = velocidade;
     if (voltarATocar) tocar();
@@ -741,9 +752,10 @@
     audio.addEventListener('error', () => {
       if (!audio.hasAttribute('src') || !noPlayer) return;
       const voltarATocar = Date.now() - quisTocar < 20000;
-      if (quedas < 2) {
+      const maxTentativas = Math.max(2, bases.length);
+      if (quedas < maxTentativas) {
         quedas += 1;
-        recarregar(voltarATocar);
+        recarregar(voltarATocar, bases.length > 1);
         return;
       }
       falhou = true;
@@ -830,7 +842,13 @@
     try {
       const [lista, config] = await Promise.all([json('aulas.json'), json('config.json').catch(() => ({}))]);
       dados = lista;
-      if (typeof config.audioBase === 'string') base = config.audioBase;
+      if (Array.isArray(config.audioBases) && config.audioBases.length) {
+        bases = config.audioBases.filter((u) => typeof u === 'string' && u.trim());
+        base = bases[0] || base;
+      } else if (typeof config.audioBase === 'string') {
+        base = config.audioBase;
+        bases = [base];
+      }
       if (config.audioPastas === false) emPastas = false;
     } catch {
       const b = el('button', { type: 'button', class: 'botao' }, 'Tentar de novo');
