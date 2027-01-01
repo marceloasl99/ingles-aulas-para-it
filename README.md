@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://marceloasl99.github.io/-ingles-aulas-para-it/"><img src="https://img.shields.io/badge/▶️%20Abrir%20o%20Curso-GitHub%20Pages-0f223d?style=for-the-badge" alt="Abrir o curso" /></a>
+  <a href="https://marceloasl99.github.io/ingles-aulas-para-it/"><img src="https://img.shields.io/badge/▶️%20Abrir%20o%20Curso-GitHub%20Pages-0f223d?style=for-the-badge" alt="Abrir o curso" /></a>
   &nbsp;
   <img src="https://img.shields.io/badge/🎧%20Áudios-Em%20preparação%20(100%20roteiros%20prontos)-e39b00?style=for-the-badge" alt="Áudios em preparação" />
 </p>
@@ -79,7 +79,7 @@ Toda aula tem sempre os mesmos **5 blocos**: conceito do dia, exemplos e contras
 
 ## 📱 Como usar o site
 
-1. Abra o site no celular ou computador: **<https://marceloasl99.github.io/-ingles-aulas-para-it/>**.
+1. Abra o site no celular ou computador: **<https://marceloasl99.github.io/ingles-aulas-para-it/>**.
 2. O botão no topo continua exatamente de onde você parou; o mapa das 3 trilhas leva direto a qualquer módulo.
 3. Ouça com fone Bluetooth: botões do fone e tela bloqueada controlam o player (*Media Session API*) assim que os MP3s forem publicados.
 4. Use saltos de `−15s` / `+15s` para repetir trechos e velocidade de `0,85×` a `1,5×`.
